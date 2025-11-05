@@ -1,4 +1,16 @@
 /* Add your CSS styles here */
+.display-4{
+    margin-top: 100px;
+    font-weight: bolder;
+    color: #fafdfe;
+
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    background: linear-gradient(45deg , #eb63b4 , #d1a1c3);
+}
+
 .carousel-img {
     height: 300px;
     object-fit: cover;
@@ -14,8 +26,19 @@
 }
 
 #packageCarousel {
-    max-width: 800px;
+    max-width: 900px;
     margin: 0 auto;
+    margin-top: 80px;
+    background-color: #e0f7fa;
+}
+ 
+.head{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.carousel-item{
+    height: 500px;
 }
 
 .custom-caption {
@@ -61,6 +84,10 @@
 
 /* form styling .. */
 
+.booking-section{
+    background-color: #e0f7fa;
+}
+
 .booking-form {
     background: linear-gradient(135deg, #ffffff, #e0f7fa);
     padding: 30px;
@@ -94,6 +121,81 @@
 }
 
 .btn-primary:hover {
-    background: linear-gradient(45deg, #4d1a61, #1c6d81);
+    background: linear-gradient(45deg, #261c61, #1c6d81);
     transform: scale(1.05);
+}
+
+/* Destinations */
+.destinations {
+  padding: 50px 30px;
+  text-align: center;
+  
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+ 
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 15px;
+   
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+   
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+/* About */
+.about {
+  background: #6f879e;
+  color: white;
+  padding: 50px 30px;
+  text-align: center;
+}
+
+
+
+/* Footer */
+footer {
+  background: #4e5051;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #93b5d7;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 50%;
+    padding: 10px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
 }
